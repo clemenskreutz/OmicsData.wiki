@@ -35,13 +35,11 @@ After applying DIMA the suggested algorithm and the respective imputation are sa
 
 DIMA performs imputation via Rlink and all R packages used for imputation have to be installed beforehand:
 
-`packages <-c('Rtools','R.matlab','amap','mice','norm','Amelia','Hmisc','imputeLCMD','missForest', 'softImpute','VIM','rrcovNA','missMDA','mi','DMwR','GMSimpute')`
+`packages <-c('Rtools','R.matlab','amap','mice','norm','Amelia','Hmisc','imputeLCMD','missForest','softImpute','VIM','rrcovNA','missMDA','mi','DMwR','GMSimpute')
 
-`for (i in 1:length(packages)){`
-
-  `install.packages(packages[i], dependencies=TRUE, repos='http://cran.rstudio.com/')`
-
-`}`
+for (i in 1:length(packages)){
+  install.packages(packages[i], dependencies=TRUE, repos='http://cran.rstudio.com/')
+}
 
 `install.packages("BiocManager")`
 
