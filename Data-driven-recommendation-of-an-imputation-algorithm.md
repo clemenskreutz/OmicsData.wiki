@@ -7,11 +7,11 @@ Missing value imputation is a crucial and essential step in a proteomics analysi
 
 ## Method
 DIMA consists of five main steps:
-1. The pattern of missing values in the original data I is learned by logistic regression analysis.
-2. A data matrix K is defined as a subset of the original data I without or only few MVs to generate a reference data set to evaluate imputation performance. K should contain at least 50 proteins.
-3. To generate a pattern of missing data with the same distribution as in the original dataset, the logistic regression model of step 1 is applied to the known data set K. Bernoulli trials are performed to simulate different patterns S of MVs. By default n=5 different patterns are generated.
-4. Various imputation algorithms are applied to the data subset K with patterns S of MVs and ranked by their root mean square error (RMSE). The best-performing algorithm is defined by the lowest mean rank over the simulated patterns S of MVs.
-5. The best-performing imputation algorithm of step 4 is recommended as imputation algorithm for the original data set $I$ and imputation of $I$ is performed.
+1. The pattern of missing values in the original data *I* is learned by logistic regression analysis.
+2. A data matrix *K* is defined as a subset of the original data *I* without or only few MVs to generate a reference data set to evaluate imputation performance. *K* should contain at least 50 proteins.
+3. To generate a pattern of missing data with the same distribution as in the original dataset, the logistic regression model of step 1 is applied to the known data set *K*. Bernoulli trials are performed to simulate different patterns *S* of MVs. By default n=5 different patterns are generated.
+4. Various imputation algorithms are applied to the data subset *K* with patterns *S* of MVs and ranked by their root mean square error (RMSE). The best-performing algorithm is defined by the lowest mean rank over the simulated patterns *S* of MVs.
+5. The best-performing imputation algorithm of step 4 is recommended as imputation algorithm for the original data set *I* and imputation of *I* is performed.
 
 ## Usage
 An OmicsData object is created by
@@ -38,7 +38,9 @@ DIMA performs imputation via Rlink and all R packages used for imputation have t
 `packages <-c('Rtools','R.matlab','amap','mice','norm','Amelia','Hmisc','imputeLCMD','missForest','softImpute','VIM','rrcovNA','missMDA','mi','DMwR','GMSimpute')`
 
 `for (i in 1:length(packages)){`
+
    `install.packages(packages[i], dependencies=TRUE, repos='http://cran.rstudio.com/')`
+
 `}`
 
 `install.packages("BiocManager")`
