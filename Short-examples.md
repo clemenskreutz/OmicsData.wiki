@@ -1,5 +1,3 @@
-## Short examples
-
 To demonstrate the @OmicsData toolbox, here we give some processing, analysis and plotting examples:
 
 ![OmicsIntro](https://user-images.githubusercontent.com/30629788/80489042-90a74080-895f-11ea-82fa-f55a45ce31e4.PNG)
